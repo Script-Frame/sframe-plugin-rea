@@ -1,0 +1,25 @@
+{
+  "manifest_version": 2,
+  "id": "sframe.rea-video",
+  "name": "SFrame REA Video",
+  "description": "Analyze reference videos and plan editable SFrame compositions.",
+  "version": "1.0.0",
+  "kind": "skills_pack",
+  "api_version": 1,
+  "repository": "https://github.com/Script-Frame/sframe-plugin-rea-video",
+  "license": "LicenseRef-SFrame",
+  "author": {
+    "name": "2noScript",
+    "github": "2noScript",
+    "avatar_url": "https://github.com/2noScript.png"
+  },
+  "requires": [],
+  "items": [
+    {
+      "id": "278",
+      "name": "sframe-reverse-video",
+      "kind": "skill",
+      "entry": "plugins/sframe-reverse-video/SKILL.md"
+    }
+  ]
+}
