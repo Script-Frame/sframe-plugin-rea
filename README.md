@@ -2,6 +2,16 @@
 
 Analyze reference videos and plan editable SFrame compositions.
 
+<div align="center">
+
+<img src="docs/cases/demo.gif" width="440" alt="Original bamboo story on the left and the editable SFrame animation on the right, shown at matching timestamps">
+
+**Chuyện cây tre · The Bamboo Story**<br>
+Three moments from the original Reel and the SFrame Comp, played in sync.<br>
+The characters, scenery and captions can be edited separately in the Comp.
+
+</div>
+
 ## Install
 
 ```text
