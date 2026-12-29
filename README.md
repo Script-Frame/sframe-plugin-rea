@@ -18,11 +18,11 @@ The characters, scenery and captions can be edited separately in the Comp.
 https://github.com/Script-Frame/sframe-plugin-rea-video
 ```
 
-In **Settings → Plugins → Built-in**, select **SFrame REA Video → Install**. If your version does not list it, use **Add plugin** with the URL above.
+Enable **SFrame REA Video** in **Settings → Plugins → Built-in**. If it is missing, use **Add plugin** with the URL above.
 
 ## Usage
 
-Enable the [skills](plugins/) you need in **Settings → Skills**. Run `sframe skills list --json` to check availability.
+Enable the [skills](plugins/) you need in **Settings → Skills**. Run `sframe skills path <id> --json` in a project to fetch one guide.
 
 ## Links
 

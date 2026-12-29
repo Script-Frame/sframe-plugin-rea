@@ -3,7 +3,7 @@
   "id": "sframe.rea-video",
   "name": "SFrame REA Video",
   "description": "Analyze reference videos and plan editable SFrame compositions.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "kind": "skills_pack",
   "api_version": 1,
   "repository": "https://github.com/Script-Frame/sframe-plugin-rea-video",
