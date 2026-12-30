@@ -21,16 +21,5 @@
       "kind": "skill",
       "entry": "plugins/sframe-reverse-video/SKILL.md"
     }
-  ],
-  "descriptions": {
-    "278": "Analyze a rendered reference video shot by shot, extract a reusable style or plan and rebuild an editable SFrame Comp. Use for questions about hooks, pacing, camera motion, captions, sound sync or how an edit was made."
-  },
-  "files": {
-    "LICENSE": "44346cd56fc07e53044e5a926bb27f94064968484e3972cde240a6ab37360239",
-    "plugins/sframe-reverse-video/SKILL.md": "4e9901ed912474fffecd4957089561ed9aad917daa884f2a4fcc1269e8bf6126",
-    "plugins/sframe-reverse-video/references/audio-and-text.md": "baf44ca103683ed90a1cceaa75dd7d6a5797b8cf0c7bfe8921ba8b6bf7353e5b",
-    "plugins/sframe-reverse-video/references/rebuild.md": "2a651683571a0332e98fcb37e6f6b2f0361c0438e40c5add5c74dee0089785e2",
-    "plugins/sframe-reverse-video/references/reference-analysis.md": "931a0ca65a3d1872c48142394341fdb8570d2e11cacb174eef6f0582aede3392",
-    "plugins/sframe-reverse-video/references/shot-review.md": "506880fba7887d926949f6ae9ee25f2a43232369afb6403c46cd5f0ac0a63b08"
-  }
+  ]
 }
