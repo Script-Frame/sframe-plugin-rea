@@ -1,3 +1,3 @@
 # REA Video
 
-- [278 · Reference video analysis and reconstruction](plugins/sframe-reverse-video/SKILL.md)
+- [278 · Image and video analysis and reconstruction](plugins/sframe-reverse-video/SKILL.md)

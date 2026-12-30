@@ -1,6 +1,6 @@
 # SFrame REA Video
 
-Analyze reference videos and plan editable SFrame compositions.
+Analyze still images and reference videos to plan editable SFrame compositions.
 
 <div align="center">
 

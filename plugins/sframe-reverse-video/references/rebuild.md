@@ -6,7 +6,13 @@ For a faithful reconstruction, preserve the measured cut, frame layout and inten
 
 Inventory each needed element as supplied, reusable with permission, newly authored, approximated or blocked. For an all-code Comp, keep the reference video and captured full frames out of the delivered layers. When retaining authorized footage, identify which edits remain flattened. Keep separately editable text, foreground, environment and sound accessible.
 
-## Map time and layers
+## Plan from one image
+
+For `source_kind: "image"`, choose a positive Comp duration for the requested result at 120000 ticks per second. The source range [0, 1) represents a single observation. Use `shot_id: 1` and `evidence_ticks: [0]` for every layer, including late entrances. Keep each layer inside the Comp, keyframes local to its start, overlapping layers at distinct z values and `audio_cues: []`. Compare the assembled layout to the original image at a representative Comp frame.
+
+Validate with `sframe rea validate "$run" --plan "$run/plan.json" --json` or `sframe_rea_validate`. Continue to [graphics selection](#choose-graphics-for-each-layer). Do not claim measured perspective or occlusion changes from a single view. Use an explicit `model_3d` kind for intentional 3D work and document assumptions about hidden geometry.
+
+## Map video time and layers
 
 Use 120000 ticks per second and half-open intervals. Subtract the measured range start once to obtain Comp time. Subtract the layer's Comp start again for its keyframes. Use a separate layer ID within each shot, split at the shot boundary, preserve continuity through shared actor or asset identifiers and give simultaneous layers distinct z values. Higher z is in front. Keyframes increase strictly within the layer. Keep center_x, center_y and opacity keyframe values between 0 and 1.
 
