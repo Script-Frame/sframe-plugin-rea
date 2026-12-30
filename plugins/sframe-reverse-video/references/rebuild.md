@@ -29,6 +29,36 @@ This example uses source ticks [600000, 1320000), a cut at 900000 and a measured
 
 Every shot needs coverage. Each layer's evidence ticks must be inside its source interval. For audio_cues, cite only observed audio_events, including the exact source tick corresponding to at_ticks. Keep other cues in review notes. With no measured onsets use an empty array. For a saved run, write the plan to a new file alongside the measurements. With `run` set to the analysis output directory, validate with `sframe rea validate "$run" --plan "$run/plan.json" --json` or `sframe_rea_validate` with session_id, analysis_id and the plan object. Fix rejected timing or evidence before authoring. Validation cannot prove visual similarity or that an asset exists.
 
+## Choose graphics for each layer
+
+Check `sframe rea capabilities --json` or `sframe_rea_capabilities` for
+`graphics.strategies`. If absent, report that this build lacks automatic
+recommendations. Use the [shot review](shot-review.md#choose-how-to-rebuild-each-layer)
+to choose explicit layer kinds and validate timing. Skip the automatic steps below.
+
+On supported builds, compare each shot's `graphics.samples` and
+`graphics.candidates` with the actual images. If the saved analysis predates
+these fields, request a new analysis when pixel measurements are required.
+Use the reported source ticks. A whole-frame signal cannot identify a layer in
+a composite. Treat residual motion as a reason to inspect depth. A moving flat
+sprite or bad track can produce the same signal.
+
+Use `kind: "auto"` in the plan to request a measured recommendation. For
+overlapping layers, add the relevant `visual_features` array to each layer.
+Use feature names from capabilities. For example, cite two distinct measured
+times for `["perspective_change", "occlusion_change"]` when a turning object
+reveals a different face. Keep an editable title on a separate layer using
+`["editable_text"]`. Retain a specific kind when required by the brief.
+Supply top-level `available_renderers` only when the target's limits are known.
+
+Read the `graphics` array from validation. For `review`, inspect the indicated
+frames, split the layers or add observations and validate again. For `blocked`,
+report the missing renderer before changing the approach. For `recommended`,
+review the library contract in the installed Comp skill, pin dependencies and
+test the indicated behavior. Check Preview, backward seeking and worker output
+at matching ticks. Never claim a library was detected in the original export
+or that a successful plan validation proves renderer compatibility.
+
 ## Build in SFrame
 
 - Discover `comp` for the package contract, `sframe-media` for source assets and `sframe-edit` for authorized Timeline changes. Preserve existing edits. Use a fresh `sframe comp init <id> --duration-ms <ms> --json` in the target project for a new Comp. Keep the generated HTML, data-sframe-sdk, pinned dependencies and stylesheet. Use the installed SDK contract for mount, renderFrame and dispose. Derive animation deterministically from timeTicks. Test seeking backwards.
